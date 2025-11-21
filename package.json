@@ -1,5 +1,5 @@
 {
-  "name": "mcp-memory-libsql",
+  "name": "@iflow-mcp/mcp-memory-libsql",
   "version": "0.0.16",
   "description": "LibSQL-based persistent memory tool for MCP with optimized text search",
   "license": "MIT",
